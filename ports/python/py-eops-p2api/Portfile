@@ -18,10 +18,10 @@ homepage            https://pypi.org/project/p2api/
 master_sites        pypi:p/p2api
 distname            p2api-${version}
 
-checksums           md5     7df3a32d563292bc8d557e8dab24a3d6 \
-                    rmd160  3dd06df4f73f46d820179c8c214263997a0186c1 \
-                    sha256  024966f21b1a66ba51a08fd4084ce253139ace6ed3649ea778af9229f90aa80a \
-                    size    33732
+checksums           md5     6dcd96300c7627ab435ba3abc51161a2 \
+                    rmd160  0b8e03acecb1cf4f4eead53d8eca795b73ae0379 \
+                    sha256  1731c33745b7e1f168b350463a6e86a4a8f625fd442a5723dd9d2f5e59eb1afd \
+                    size    39306
 
 python.versions     27 34 35 36 37 38 39 310 311 312 313 314
 
