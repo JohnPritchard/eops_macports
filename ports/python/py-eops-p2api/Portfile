@@ -1,0 +1,35 @@
+# -*- coding: utf-8; mode: tcl; tab-width: 4; indent-tabs-mode: nil; c-basic-offset: 4 -*- vim:fenc=utf-8:ft=tcl:et:sw=4:ts=4:sts=4
+
+PortSystem          1.0
+PortGroup           python 1.0
+PortGroup           github 1.0
+
+name                py-eops-p2api
+version             1.2.9
+maintainers         john.david.pritchard@gmail.com
+
+categories-append   science
+description         ESO's p2 API
+long_description    ESO's p2 API which can be used to create, modify, or delete observation blocks (OBs), containers and an accompanying ReadMe file that define an observing run.
+
+platforms           darwin
+
+homepage            https://pypi.org/project/p2api/
+master_sites        pypi:p/p2api
+distname            p2api-${version}
+
+checksums           md5     7df3a32d563292bc8d557e8dab24a3d6 \
+                    rmd160  3dd06df4f73f46d820179c8c214263997a0186c1 \
+                    sha256  024966f21b1a66ba51a08fd4084ce253139ace6ed3649ea778af9229f90aa80a \
+                    size    33732
+
+python.versions     27 34 35 36 37 38 39 310 311 312 313 314
+
+if {${name} ne ${subport}} {
+   depends_build-append    port:py${python.version}-setuptools \
+                           port:py${python.version}-hatch \
+
+   depends_run-append      port:py${python.version}-requests \
+                           port:py${python.version}-keyring \
+
+}
