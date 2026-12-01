@@ -6,7 +6,7 @@ PortGroup           github 1.0
 
 name                py-eops-p2api
 version             1.2.9
-maintainers         john.david.pritchard@gmail.com
+maintainers         @JohnPritchard
 
 categories-append   science
 description         ESO's p2 API
